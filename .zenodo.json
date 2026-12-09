@@ -1,0 +1,95 @@
+{
+  "title": "The asymptotic list acyclic edge coloring conjecture",
+  "resource_type": {
+    "id": "publication-preprint"
+  },
+  "publication_date": "2026-12-09",
+  "version": "1.0.0",
+  "publisher": "Zenodo",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0009-2486-2485"
+          }
+        ]
+      },
+      "affiliations": []
+    },
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Peiwei",
+        "family_name": "Wu",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0008-3096-1669"
+          }
+        ]
+      },
+      "affiliations": []
+    }
+  ],
+  "contributors": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0009-2486-2485"
+          }
+        ]
+      },
+      "affiliations": [],
+      "role": {
+        "id": "contactperson"
+      }
+    }
+  ],
+  "description": "For every positive surplus E, every finite simple graph of maximum degree at most D admits a proper acyclic edge coloring from arbitrary lists of floor((1 + E)D) colors for all sufficiently large D. The degree threshold is independent of the graph order and of the union of the lists. A second sample of assignments at one edge gives a positive density of colors safe against short alternating paths. Joint bounds for prescribed assignments and vacancies control the erasure of entire cycles and long paths, followed by completion from the original lists. Examples on squares, stars and tree balls identify obstructions to extending incidence pruning and alternating-path tracing to pairwise correspondence matchings.",
+  "subjects": [
+    {
+      "subject": "Acyclic list chromatic index"
+    },
+    {
+      "subject": "Edge coloring"
+    },
+    {
+      "subject": "Correspondence coloring"
+    },
+    {
+      "subject": "Nibble"
+    },
+    {
+      "subject": "Local lemma"
+    },
+    {
+      "subject": "05C15"
+    },
+    {
+      "subject": "05D40"
+    }
+  ],
+  "languages": [
+    {
+      "id": "eng"
+    }
+  ],
+  "rights": [
+    {
+      "id": "cc-by-4.0"
+    },
+    {
+      "id": "mit"
+    }
+  ]
+}

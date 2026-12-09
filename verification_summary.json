@@ -1,0 +1,379 @@
+{
+  "check_groups": 12,
+  "checks": {
+    "alternative_routes": {
+      "additive_cases": 54,
+      "incident_budget_cases": 18,
+      "partition_size_triples": {
+        "12": 703,
+        "4": 91,
+        "6": 190,
+        "8": 325
+      },
+      "square_fans": {
+        "16": {
+          "available": 9,
+          "safe": 0
+        },
+        "4": {
+          "available": 3,
+          "safe": 0
+        },
+        "8": {
+          "available": 5,
+          "safe": 0
+        }
+      },
+      "vertex_flag_cases": 6
+    },
+    "branch_supports": {
+      "center_pairs": 27300,
+      "pairs_by_type_and_distance": {
+        "assignment-assignment/2": 146,
+        "assignment-assignment/4": 505,
+        "assignment-assignment/6": 1421,
+        "assignment-assignment/8": 2917,
+        "assignment-assignment/far": 3411,
+        "assignment-job/3": 342,
+        "assignment-job/5": 924,
+        "assignment-job/7": 2334,
+        "assignment-job/far": 10800,
+        "job-job/4": 136,
+        "job-job/6": 318,
+        "job-job/8": 714,
+        "job-job/far": 3332
+      },
+      "radius": 4,
+      "seed": 12345,
+      "trees": 300
+    },
+    "correspondence": {
+      "binary_star_subsets": 504,
+      "nonflat_trees": {
+        "3": {
+          "depth_five_paths": 8,
+          "extensions_per_step": 2
+        },
+        "4": {
+          "depth_five_paths": 27,
+          "extensions_per_step": 3
+        },
+        "6": {
+          "depth_five_paths": 125,
+          "extensions_per_step": 5
+        }
+      },
+      "star_examples": {
+        "1024": {
+          "expected_survivors_upper_bound": "4.91962214e-09",
+          "sampled_at_root": 32,
+          "surviving_at_root": 0
+        },
+        "256": {
+          "expected_survivors_upper_bound": "0.000481544352",
+          "sampled_at_root": 17,
+          "surviving_at_root": 0
+        },
+        "64": {
+          "expected_survivors_upper_bound": "0.0838413126",
+          "sampled_at_root": 7,
+          "surviving_at_root": 0
+        }
+      },
+      "twisted_square_components": {
+        "16": 1,
+        "4": 1,
+        "8": 1
+      }
+    },
+    "cycle_charges": {
+      "aggregate_bounds": 2992,
+      "partial_colorings": 150,
+      "positive_fixed_pair_counts": 573,
+      "seed": 73,
+      "simple_cycles": 15
+    },
+    "exact_selection": {
+      "directed_message_probabilities": 20,
+      "indicator_patterns": 24,
+      "joint_probabilities": {
+        "3": {
+          "actual": "36114882072436028711/1648394964947649996000",
+          "relaxed": "7627642320743/237391725330375"
+        },
+        "4": {
+          "actual": "5543864527074551395987/329678992989529999200000",
+          "relaxed": "1932097804039903/47478345066075000"
+        }
+      },
+      "outcomes": 78125,
+      "selection_marginals": 14,
+      "selection_mass_per_round": "3/32",
+      "variable_endpoint_sizes": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fresh_attachments": {
+      "fresh_extension_ranks": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "initial_rank": 11,
+      "reused_color_rank": 13
+    },
+    "full_deletion": {
+      "distinct_cycle_edges_erased": 11,
+      "initially_vacant_opposite_jobs": 1,
+      "long_path_edges_erased": 11,
+      "new_assignments_before_shared_pin": 3,
+      "surviving_arms": 6
+    },
+    "parameters": {
+      "charge_upper_bound": "0.095",
+      "examples": {
+        "1": {
+          "C_h": 5865298,
+          "alpha": "5/4",
+          "b0": "1.721240413518348E-45",
+          "charge_sum": "9.383000000000000E-2",
+          "charge_terms": [
+            "5.305137681433053E-29",
+            "6.250000000000000E-2",
+            "3.132992007992008E-2",
+            "7.992007992007992E-8"
+          ],
+          "eta": "1.834135722428711E-54",
+          "g": 1850,
+          "h": 1712,
+          "h_alpha": "4.248354255291589E-20",
+          "log2_K_bit_length": 1852,
+          "log2_R_bit_length": 1853,
+          "r0": "4.401973485121849E-51",
+          "rho": "9/10",
+          "rounding_example_log2_D": 336,
+          "rounding_example_q_bits": 266,
+          "s": "6.638053523893108E-22"
+        },
+        "1/10": {
+          "C_h": 1477124290,
+          "alpha": "21/20",
+          "b0": "5.869622405107256E-187",
+          "charge_sum": "9.383000000000000E-2",
+          "charge_terms": [
+            "2.334330637210504E-100",
+            "6.250000000000000E-2",
+            "3.132998095691502E-2",
+            "1.904308497976672E-8"
+          ],
+          "eta": "2.483551335542681E-198",
+          "g": 27930,
+          "h": 27176,
+          "h_alpha": "7.845218405537061E-91",
+          "log2_K_bit_length": 27932,
+          "log2_R_bit_length": 27933,
+          "r0": "3.576822984307207E-193",
+          "rho": "41/42",
+          "rounding_example_log2_D": 1280,
+          "rounding_example_q_bits": 975,
+          "s": "1.225815375865166E-92"
+        },
+        "1/100": {
+          "C_h": 11110223908210,
+          "alpha": "201/200",
+          "b0": "2.424198964447107E-1754",
+          "charge_sum": "9.383000000000000E-2",
+          "charge_terms": [
+            "4.957437459107280E-885",
+            "6.250000000000000E-2",
+            "3.132999800999975E-2",
+            "1.990000248750031E-9"
+          ],
+          "eta": "1.363720808236661E-1769",
+          "g": 2366976,
+          "h": 2356928,
+          "h_alpha": "1.594351546348574E-874",
+          "log2_K_bit_length": 2366978,
+          "log2_R_bit_length": 2366979,
+          "r0": "1.543730093526179E-1761",
+          "rho": "401/402",
+          "rounding_example_log2_D": 11700,
+          "rounding_example_q_bits": 8792,
+          "s": "2.491174291169647E-876"
+        },
+        "1/2": {
+          "C_h": 5865298,
+          "alpha": "5/4",
+          "b0": "1.721240413518348E-45",
+          "charge_sum": "9.383000000000000E-2",
+          "charge_terms": [
+            "5.305137681433053E-29",
+            "6.250000000000000E-2",
+            "3.132992007992008E-2",
+            "7.992007992007992E-8"
+          ],
+          "eta": "1.834135722428711E-54",
+          "g": 1850,
+          "h": 1712,
+          "h_alpha": "4.248354255291589E-20",
+          "log2_K_bit_length": 1852,
+          "log2_R_bit_length": 1853,
+          "r0": "4.401973485121849E-51",
+          "rho": "9/10",
+          "rounding_example_log2_D": 336,
+          "rounding_example_q_bits": 266,
+          "s": "6.638053523893108E-22"
+        },
+        "1/4": {
+          "C_h": 55303630,
+          "alpha": "9/8",
+          "b0": "2.959327035850296E-81",
+          "charge_sum": "9.383000000000000E-2",
+          "charge_terms": [
+            "3.866274968650422E-47",
+            "6.250000000000000E-2",
+            "3.132995558023320E-2",
+            "4.441976679622432E-8"
+          ],
+          "eta": "3.344408671558151E-91",
+          "g": 5544,
+          "h": 5258,
+          "h_alpha": "5.570528974831528E-38",
+          "log2_K_bit_length": 5546,
+          "log2_R_bit_length": 5547,
+          "r0": "4.206483737799421E-87",
+          "rho": "17/18",
+          "rounding_example_log2_D": 574,
+          "rounding_example_q_bits": 445,
+          "s": "8.703951523174263E-40"
+        }
+      },
+      "lll_ball_coefficient": 4,
+      "lll_dependency_coefficient": 8,
+      "moment_coefficient": 100,
+      "surplus_values": 5
+    },
+    "pin_geometry": {
+      "cyclic_matching_patterns": 492,
+      "fixed_end_patterns": 860,
+      "rooted_path_pin_patterns": 860
+    },
+    "two_blank_uniqueness": {
+      "distinct_subcoloring_root_tests": 114,
+      "rooted_cycle_incidences": 144,
+      "simple_cycles": 3,
+      "subcolorings": 64
+    },
+    "variable_list_samples": {
+      "graph": "K_80,80",
+      "list_size": 120,
+      "maximum_input_endpoint_size": 45,
+      "raw_mass_per_round": 0.12,
+      "resource_cap": 5,
+      "rounds": 3,
+      "sampling_probability": 0.01,
+      "seed": 2027,
+      "square_cap": 6,
+      "target_mass_per_round": 0.042,
+      "trials": [
+        {
+          "130": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 109,
+              "minimum_square_safe": 109
+            },
+            "retained": 7048,
+            "selected": 886,
+            "square_factors": 49,
+            "surviving": 886
+          },
+          "6": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 106,
+              "minimum_square_safe": 106
+            },
+            "retained": 7585,
+            "selected": 950,
+            "square_factors": 152,
+            "surviving": 950
+          }
+        },
+        {
+          "130": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 105,
+              "minimum_square_safe": 105
+            },
+            "retained": 7283,
+            "selected": 916,
+            "square_factors": 73,
+            "surviving": 916
+          },
+          "6": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 106,
+              "minimum_square_safe": 106
+            },
+            "retained": 7621,
+            "selected": 964,
+            "square_factors": 152,
+            "surviving": 964
+          }
+        },
+        {
+          "130": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 104,
+              "minimum_square_safe": 104
+            },
+            "retained": 7195,
+            "selected": 937,
+            "square_factors": 61,
+            "surviving": 937
+          },
+          "6": {
+            "erased": 0,
+            "inspection": {
+              "inspected_jobs": 33,
+              "minimum_available": 104,
+              "minimum_square_safe": 104
+            },
+            "retained": 7597,
+            "selected": 996,
+            "square_factors": 134,
+            "surviving": 996
+          }
+        }
+      ],
+      "universe_size": 360
+    },
+    "virtual_inspection": {
+      "connected_real_child_pairs": 1,
+      "cycle_through_factor": 8,
+      "cycle_through_virtual_root": null,
+      "defect_vertices": 5,
+      "disjoint_pairs": {
+        "distinct_cycle_children": 18,
+        "distinct_roots": 64,
+        "endpoint_and_cycle": 24,
+        "same_cycle_children": 12,
+        "two_endpoints": 2
+      },
+      "first_return_to_job_cycle": 8
+    }
+  },
+  "status": "passed"
+}
